@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indonesia Home Visit</title>
+    <link rel="stylesheet" href="frontendpjbl.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Tripnesia</h1>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link active" data-page="home">Beranda</a></li>
+                <li><a href="#" class="nav-link" data-page="favorites">Favorit Saya</a></li>
+                <li><a href="#" class="nav-link" data-page="contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div id="mainContent">
+
+            <div class="search-filter">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Cari tempat wisata...">
+                </div>
+                <div class="categories">
+                    <button class="category-btn active" data-category="all">Semua</button>
+                    <button class="category-btn" data-category="pantai">Pantai</button>
+                    <button class="category-btn" data-category="gunung">Gunung</button>
+                    <button class="category-btn" data-category="budaya">Budaya</button>
+                    <button class="category-btn" data-category="sejarah">Sejarah</button>
+                </div>
+            </div>
+
+            <div id="tourismGrid" class="tourism-grid"></div>
+            <div id="noResults" class="no-results" style="display: none;">
+                Wisata tidak ditemukan
+            </div>
+        </div>
+
+        <div id="favoritesSection" class="favorites-section" style="display: none;">
+            <h2>🌟 Tempat Wisata Favorite Saya</h2>
+            <div id="favoritesGrid" class="favorites-grid"></div>
+        </div>
+
+        <div id="contactPage" class="contact-page">
+            <h2>📝 Kritik & Saran</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="userName">Nama Pengguna</label>
+                    <input type="text" id="userName" required>
+                </div>
+                <div class="form-group">
+                    <label for="userEmail">Email</label>
+                    <input type="email" id="userEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan atau Saran</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Kirim</button>
+                <div id="successMessage" class="success-message">
+                    Terima kasih atas saran Anda! 🎉
+                </div>
+            </form>
+        </div>
+
+    </div>
+
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle"></h2>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <img id="modalImage" class="modal-image" src="" alt="">
+            <p id="modalDescription"></p>
+            <p id="modalLocation" style="font-weight: 500; color: #667eea;"></p>
+        </div>
+    </div>
+
+    <script src="frontendpjbl.js"></script>
+
+</body>
+</html>
